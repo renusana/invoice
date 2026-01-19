@@ -1,0 +1,99 @@
+/* add the style page */
+
+/* DEFAULT (Desktop ≥1024px) */
+@media (min-width: 1024px) {
+    .invoice-header h1 {
+        font-size: 3rem;
+    }
+
+    .action-card {
+        min-height: 80px;
+    }
+}
+
+/* TABLET (≤768px)*/
+@media (max-width: 768px) {
+
+    /* Action buttons stack better */
+    .action-card {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    /* Invoice header */
+    .invoice-header {
+        text-align: center;
+    }
+
+    /* Logo + company info */
+    .invoice-company {
+        justify-content: center !important;
+        text-align: center;
+    }
+
+    /* Invoice title */
+    .invoice-title {
+        text-align: center !important;
+        margin-top: 10px;
+    }
+
+    /* Client & invoice info */
+    .invoice-info {
+        font-size: 1rem;
+    }
+
+    /* Signature alignment */
+    .signature-section {
+        text-align: center !important;
+        align-items: center;
+    }
+
+    .signature-section hr {
+        margin: auto;
+    }
+}
+
+/* MOBILE (≤320px) */
+@media (max-width: 320px) {
+
+    h2 {
+        font-size: 1.2rem;
+    }
+
+    h5 {
+        font-size: 1rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+
+    /* Reduce padding */
+    .container,
+    .container-fluid {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+
+    /* Action icons */
+    .action-card img {
+        width: 24px;
+    }
+
+    /* Table font */
+    table {
+        font-size: 0.8rem;
+    }
+
+    /* QR code */
+    .qr-img {
+        width: 110px !important;
+    }
+
+    /* Total section */
+    .total-box {
+        padding: 6px 12px !important;
+        font-size: 0.9rem;
+    }
+}

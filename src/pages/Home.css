@@ -1,0 +1,28 @@
+/* Add style in home page */
+
+.banner-section {
+    min-height: 80vh;
+    background-color: #f8fff8;
+}
+
+.banner-title {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #0a1172;
+}
+
+.banner-text {
+    font-size: 1.4rem;
+    color: #333;
+    max-width: 520px;
+}
+
+.banner-image {
+    max-width: 85%;
+}
+
+.generate {
+    background-color: #0a1172 !important;
+    color: #fff !important;
+    font-size: 1.2rem !important;
+}

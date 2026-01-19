@@ -1,0 +1,17 @@
+/* Add style of navbar section */
+
+.nav-link.active {
+  font-weight: 700;
+  position: relative;
+  font-size: 19px;
+}
+
+.nav-link.active::after {
+  content: "";
+  width: 100%;
+  height: 2px;
+  background: #fff;
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+}
